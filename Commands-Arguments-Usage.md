@@ -2,9 +2,10 @@
 !speak - Turns on microphone for mic spamming. No Arguments.
 !shutup - Turns off microphone.  No Arguments.
 !console - Sends the console command provided into the console of the bots. Arguments: the name of the console command
-!connect - Connects all the clients to a server via IP. Example: !connect 172.0.0.1:1234
+!connect - Connects all the bots to a server via IP. Example: "!connect 172.0.0.1:1234"
 
-!OwnerOnly - toggle if only the owner of the party should be able to command the bots. Note: When this is set to false, other people in your party can set it back to true. Arguments: 1/0 or true/false
+!OwnerOnly - Toggle if only the owner of the party should be able to command the bots. Note: When this is set to false, other people in your party can set it back to true. Arguments: 1/0 or true/false
+!IgnoreFriends - Toggle if the bots should ignore people it has friended on steam/people that are in the party. Arguments: 1/1 or true/false
 
 !kill - Suicide.  No Arguments.
 !explode - Suicide by explosion.  No Arguments.
