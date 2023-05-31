@@ -31,5 +31,3 @@
 !taunt - Bot will execute a taunt.  No Arguments.
 
 !tauntn - Bot will execute a taunt by name. Example: !tauntn Taunt: The Schadenfreude 
-
-!attack - Starts or stops attacking with specified button.
