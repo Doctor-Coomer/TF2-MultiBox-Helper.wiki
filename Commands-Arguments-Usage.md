@@ -18,7 +18,7 @@
 
 !slot - Changes the current weapon. Arguments: 1-X, between 1 and how ever many slots there are on that class.
 
-!class - Changes the current class. Arguments: Name of the class.
+!class - Changes the current class. Arguments: Name of the class. "Random" also works.
 
 !say , !say_team , !say_party - Says text to the according channel.
 
