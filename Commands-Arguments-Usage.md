@@ -2,7 +2,7 @@
 
 !speak - Turns on microphone for mic spamming. No Arguments.
 
-!shutup - Turns off microphone.  No Arguments.
+!shutup - Turns off microphone. No Arguments.
 
 !console - Sends the console command provided into the console of the bots. Arguments: the name of the console command
 
@@ -12,9 +12,9 @@
 
 !IgnoreFriends - Toggle if the bots should ignore people it has friended on steam/people that are in the party. Arguments: 1/1 or true/false
 
-!kill - Suicide.  No Arguments.
+!kill - Suicide. No Arguments.
 
-!explode - Suicide by explosion.  No Arguments.
+!explode - Suicide by explosion. No Arguments.
 
 !slot - Changes the current weapon. Arguments: 1-X, between 1 and how ever many slots there are on that class.
 
@@ -24,13 +24,17 @@
 
 !fbot - Switch the follow bot type. Arguments: stop/friends/all
 
-!cspam - Change the chatspam type. Arguments: none/branded/custom
+!cspam - Change the chatspam type and period. Arguments: none/branded/custom or a number 1-60. The first argument can either be a number or a word, but the second argument has to be a number. Example: "!cspam branded 10" "!cspam custom" "!cspam 15" all are valid commands.
+
+!zoomdistance - Automatically zoom in when a player is close enough, regardless if they are through a wall or not. Arguments: on/off and a number. Example of valid commands: "!zoomdistance on 600" "!zoomdistance off"
+
+!autovotekick - Automatically vote out team mates. Arguments: 1/0 or on/off
 
 !lout - Change the current loadout. Arguments: a/b/c/d or 1/2/3/4
 
-!taunt - Bot will execute a taunt.  No Arguments.
+!taunt - Bot will execute a taunt. No Arguments.
 
-!tauntn - Bot will execute a taunt by name. Example: !tauntn Taunt: The Schadenfreude 
+!tauntn - Bot will execute a taunt by name. Example: !tauntn Taunt: The Schadenfreude
 
 !spin - Toggle anti-aim. Arguments: on/off or 1/0
 
